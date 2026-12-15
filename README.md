@@ -122,7 +122,7 @@ No activity tracked
 ### `> currently_shipping`
 
 <!--START_SECTION:activity-->
-Latest activity will be auto-injected by GitHub Actions.
+1. 🎉 Merged PR [#1](https://github.com/TheRuKa7/TheRuKa007/pull/1) in [TheRuKa7/TheRuKa007](https://github.com/TheRuKa7/TheRuKa007)
 <!--END_SECTION:activity-->
 
 ---
